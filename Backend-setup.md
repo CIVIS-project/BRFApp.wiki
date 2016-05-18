@@ -123,19 +123,16 @@ gulp apidoc
 # <ssh to the box>
 
 # Change to the youpower user
-sudo su youpower
+sudo su brfapp
 
 # Make sure you are in the correct directory
-cd ~/YouPower
+cd ~/code
 
 # Update to latest master
 git pull
 
-# Update the apidocs
-gulp apidoc
-
 # Restart the backend
-sudo service youpower restart
+sudo service brfapp restart
 ```
 
 NOTE: if the backend doesn't start, you can find the upstart logs
