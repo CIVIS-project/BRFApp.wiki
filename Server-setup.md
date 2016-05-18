@@ -131,13 +131,25 @@ cd ~/code
 # Update to latest master
 git pull
 
+# If there were new backend libraries installed do
+npm install
+
+# If there were new frontend libraries added 
+cd frontend
+bower install
+
+# Exit back to your user
+exit
+
 # Restart the backend
 sudo service brfapp restart
 ```
+
+
 
 NOTE: if the backend doesn't start, you can find the upstart logs
 useful for debugging in:
 
 ```
-sudo tail -n30 /var/log/upstart/youpower.log
+sudo tail -n30 /var/log/upstart/brfapp.log
 ```
