@@ -1,4 +1,4 @@
-# Backend setup
+# Server setup
 
 ## Setting up nginx as a reverse proxy for the backend
 
